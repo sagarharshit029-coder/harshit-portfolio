@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+:root {
+  --bg-void: #050507;
+  --bg-surface: #0a0a0f;
+  --bg-inset: #101018;
+  --ink-primary: #f2f2f5;
+  --ink-body: #e4e4ea;
+  --ink-muted: #b8b8c6;
+  --accent-vermilion: #ff4d00;
+  --border-hairline: rgba(255, 255, 255, 0.08);
+  --border-hairline-strong: rgba(255, 255, 255, 0.16);
+
+  /* Emil Kowalski design-eng curves */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-void);
+    color: var(--ink-primary);
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: auto;
+  }
+
+  body {
+    background-color: var(--bg-void);
+    color: var(--ink-primary);
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: "Syne", sans-serif;
+  letter-spacing: -0.04em;
+}
+
+/* Reserved strictly for tiny numeric indices (01, 02, 03) */
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tactile press feedback (emil-design-eng) */
+.tactile-press {
+  transition: transform 160ms var(--ease-out), border-color 180ms ease, background-color 180ms ease;
+}
+
+.tactile-press:active {
+  transform: scale(0.97);
+}
+
+/* Blur crossfade for clipboard / state transitions */
+.blur-crossfade {
+  transition: filter 200ms var(--ease-out), opacity 200ms var(--ease-out), transform 200ms var(--ease-out);
+}
+
+.blur-crossfade[data-transitioning="true"] {
+  filter: blur(2px);
+  opacity: 0.72;
+}
+
+/* Subtle 1px hairline utility */
+.hairline-border {
+  border-color: var(--border-hairline);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tactile-press,
+  .blur-crossfade {
+    transition-duration: 0.01ms !important;
+  }
+}
