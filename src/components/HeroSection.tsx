@@ -112,7 +112,7 @@ export function HeroSection({ reducedMotion, onExplore }: HeroSectionProps) {
           className="inline-flex items-center gap-2.5 text-sm font-medium text-[#B8B8C6]"
         >
           <span className="font-mono-num text-xs text-[#FF4D00]">01</span>
-          <span>Builder, AI Developer &amp; Hardware Tinkerer</span>
+          <span>AI Agent Builder &amp; Automation Engineer</span>
         </span>
         <span
           data-hero-meta
@@ -139,9 +139,9 @@ export function HeroSection({ reducedMotion, onExplore }: HeroSectionProps) {
             data-hero-meta
             className="mt-7 max-w-2xl text-base leading-relaxed font-normal text-[#E4E4EA] sm:text-lg"
           >
-            18-year-old builder from Dehradun crafting automated AI video pipelines,
-            Android apps, and electrostatic hardware sensors—while preparing for Class
-            12 Boards &amp; CS/AI undergrad.
+            18-year-old builder from Dehradun crafting crash-proof AI agents,
+            automated video pipelines, and interactive web apps—while preparing
+            for Class 12 Boards &amp; CS/AI undergrad.
           </p>
 
           <div data-hero-meta className="mt-8 flex flex-wrap items-center gap-4">
